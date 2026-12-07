@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "title": "BLOG.POSTS.APRENDIZADOS_DEV_TALKS_2026_TITLE",
+      "summary": "BLOG.POSTS.APRENDIZADOS_DEV_TALKS_2026_SUMMARY",
+      "slug": "aprendizados_dev_talks_2026",
+      "date": "2026-12-05",
+      "file": "aprendizados_dev_talks_2026.md",
+      "tags": [3, 2]
+    },
+    {
       "title": "BLOG.POSTS.EMPREENDE_UFFS_2026_TITLE",
       "summary": "BLOG.POSTS.EMPREENDE_UFFS_2026_SUMMARY",
       "slug": "empreende_uffs_2026",

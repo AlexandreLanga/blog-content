@@ -88,4 +88,14 @@ O olhar para um todo no ambiente da solução, não só para um sistema ou servi
 
 No fim, foi um dia cheio de assuntos diferentes e novas ideias para levar comigo. Algumas palestras me fizeram descobrir temas novos, outras me deram vontade de estudar mais, outras a reestudar e aprimorar o que já tenho comigo, e todas ajudaram a enxergar um pouco melhor o que acontece além do código que escrevemos no dia a dia.
 
+Além do bom networking e coffe breaks que estavam muito bons! Tive a oportunidade de conhecer o [Edir Muller](https://www.linkedin.com/in/edir-muller-70b08b3b/), e trocar uma ideia com ele sobre os mercados que trabalhamos, as tecnologias, e sobre como poderiamos levar o aprendizado pro ambiente de trabalho, super simpático e bom de conversar!
+
 Foi minha primeira vez no Dev Talks, mas com certeza não será a última!
+
+![Alexandre](https://res.cloudinary.com/diizw3dqm/image/upload/v1796480225/dev_talks_nxbwsi.jpg)
+
+![Talk](https://res.cloudinary.com/diizw3dqm/image/upload/v1796480225/security_oibc75.jpg)
+
+![Slides](https://res.cloudinary.com/diizw3dqm/image/upload/v1796480225/database_cnadbd.jpg)
+
+![Networking](https://res.cloudinary.com/diizw3dqm/image/upload/v1796480225/networking_fav7ww.jpg)
