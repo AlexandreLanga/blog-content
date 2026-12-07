@@ -92,8 +92,6 @@ Além do bom networking e coffe breaks que estavam muito bons! Tive a oportunida
 
 Foi minha primeira vez no Dev Talks, mas com certeza não será a última!
 
-![Alexandre](https://res.cloudinary.com/diizw3dqm/image/upload/v1796480225/dev_talks_nxbwsi.jpg)
-
 ![Talk](https://res.cloudinary.com/diizw3dqm/image/upload/v1796480225/security_oibc75.jpg)
 
 ![Slides](https://res.cloudinary.com/diizw3dqm/image/upload/v1796480225/database_cnadbd.jpg)
